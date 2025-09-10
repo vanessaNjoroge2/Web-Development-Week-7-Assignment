@@ -24,7 +24,10 @@ The project demonstrates how to bring web pages to life using **CSS3 transitions
 - Fish orders counter with **Add** and **Reset** buttons.  
 - Form validation with instant feedback.  
 
----
+├── index.html # Main content structure
+├── style.css # Styling, transitions, and animations
+├── script.js # Interactive logic and animation triggers
+├── fish.png # Image asset
 
 ## 🗂 Project Structure  
 
