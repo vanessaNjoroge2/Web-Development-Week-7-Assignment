@@ -1,33 +1,18 @@
-# 🐟 Fresh Catch Fish Business  
+# Web Development Week 7 Assignment  
 
-This is my **Week 7 Web Development Assignment** for PLP.  
-The project demonstrates how to bring web pages to life using **CSS3 transitions & animations** and **JavaScript functions**.  
+This is my Week 7 Web Development assignment project. It includes HTML, CSS, and JavaScript to demonstrate core frontend skills.  
 
----
+## 📂 Project Structure
+- `index.html` – Main webpage file  
+- `style.css` – Styling for the webpage  
+- `script.js` – JavaScript functionality  
+- `fish.png` – Image used in the project  
 
-## ✨ Features
+## 🚀 Live Demo
+Click here to view the project live:  
+👉 [Web Development Week 7 Assignment Demo](https://vanessanjoroge2.github.io/Web-Development-Week-7-Assignment/)  
 
-### 🎨 Part 1: CSS3 Transitions and Animations  
-- Smooth button hover effects.  
-- A swimming fish animation created with `@keyframes`.  
-- Sections that fade in gracefully.  
-
-### 📚 Part 2: JavaScript Functions  
-- Functions with **parameters** and **return values**.  
-- Demonstrates **local vs global scope**.  
-- Functions that update counters, validate forms, and toggle animations.  
-
-### 🎬 Part 3: Combining CSS & JavaScript  
-- JavaScript dynamically adds/removes classes to trigger CSS animations.  
-- A **dark/light mode toggle** using a button.  
-- Interactive FAQ section (expand/collapse answers).  
-- Fish orders counter with **Add** and **Reset** buttons.  
-- Form validation with instant feedback.  
-
-├── index.html # Main content structure
-├── style.css # Styling, transitions, and animations
-├── script.js # Interactive logic and animation triggers
-├── fish.png # Image asset
-
-## 🗂 Project Structure  
-
+## ⚙️ How to Run Locally
+1. Clone this repository:  
+   ```bash
+   git clone https://github.com/vanessaNjoroge2/Web-Development-Week-7-Assignment.git
